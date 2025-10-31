@@ -24,7 +24,7 @@ async def chat(request: Request):
         "model": "llama3",  # or other model you’ve pulled
         "prompt": message,
         "stream": False
-    })
+    }) 
 
     res_json = response.json()
     return {"response": res_json.get("response", "")}
